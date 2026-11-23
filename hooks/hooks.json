@@ -1,0 +1,6 @@
+{
+  "description": "vibeshield-mod: zero-network, zero-subprocess tool.call guardrails preventing accidental client-bundle secret leaks and unguarded .env git commits in Claude Code 2.1.287+.",
+  "modules": [
+    "./register.ts"
+  ]
+}
