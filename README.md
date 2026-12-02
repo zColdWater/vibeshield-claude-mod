@@ -26,11 +26,11 @@ claude plugin install vibeshield-mod
 
 Pair local edit-time guardrails with passive external verification of your deployed production domain:
 
-- **[VibeShield Web Security Scanner](https://vibe-checker.appwrite.network)** — 116-point passive production audit for client JS bundle leaks, open Supabase RLS tables, exposed sourcemaps, and CSP/HSTS headers.
-- **[InboxShield Email DNS Scanner](https://inbox-checker.appwrite.network)** — SPF 10-lookup flattening, DKIM, DMARC, MX, and BIMI deliverability audit.
-- **[CiteReady AI Search Auditor](https://citeready-checker.appwrite.network)** — Side-by-side `llms.txt`, AI crawler `robots.txt`, and Schema.org readiness benchmark.
-- **[BrandShield Domain & Trademark Matrix](https://brand-checker.appwrite.network)** — Free 78-TLD RDAP registration and preliminary USPTO trademark conflict check.
-- **[OmniForge Launch Audit MCP](https://github.com/zColdWater/mcp-launch-audit)** — Local `stdio` and zero-auth remote HTTP MCP server (`https://omnipulse-x402.appwrite.network/mcp`).
+- **[VibeShield Web Security Scanner](https://shipbastion.com)** — 116-point passive production audit for client JS bundle leaks, open Supabase RLS tables, exposed sourcemaps, and CSP/HSTS headers.
+- **[InboxShield Email DNS Scanner](https://inbox.shipbastion.com)** — SPF 10-lookup flattening, DKIM, DMARC, MX, and BIMI deliverability audit.
+- **[CiteReady AI Search Auditor](https://cite.shipbastion.com)** — Side-by-side `llms.txt`, AI crawler `robots.txt`, and Schema.org readiness benchmark.
+- **[BrandShield Domain & Trademark Matrix](https://brand.shipbastion.com)** — Free 78-TLD RDAP registration and preliminary USPTO trademark conflict check.
+- **[OmniForge Launch Audit MCP](https://github.com/zColdWater/mcp-launch-audit)** — Local `stdio` and zero-auth remote HTTP MCP server (`https://api.shipbastion.com/mcp`).
 
 ## License
 

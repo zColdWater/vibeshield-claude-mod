@@ -2,7 +2,7 @@
   "name": "vibeshield-mod",
   "version": "1.0.0",
   "description": "Pre-deploy secret-leak and client-bundle guardrail mod for Claude Code: blocks writing service-role keys, live Stripe/AWS secrets, or .env files into NEXT_PUBLIC_/VITE_ bundles and git commits.",
-  "homepage": "https://vibe-checker.appwrite.network",
+  "homepage": "https://shipbastion.com",
   "repository": "https://github.com/zColdWater/vibeshield-claude-mod",
   "license": "MIT",
   "author": {
